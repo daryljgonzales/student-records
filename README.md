@@ -2,7 +2,7 @@
 
 A C++ library that keeps track of a school's students, courses and programs. It prints an honours list, and it can save everything to a file and load it back.
 
-**Built by** Daryl Gonzales (Person and Student classes, merging and debugging) and a teammate (Course and Program classes) for SEP200 at Seneca Polytechnic, April 2026. `main.cpp` is the instructor's test program.
+**Built by** Daryl Gonzales (Person and Student classes, merging and debugging) and a teammate (Course and Program classes) for SEP200 at Seneca Polytechnic, April 2026.
 
 ## What it does
 
